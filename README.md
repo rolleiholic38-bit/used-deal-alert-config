@@ -1,0 +1,1 @@
+# used-deal-alert-config
